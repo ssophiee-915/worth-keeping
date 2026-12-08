@@ -3,7 +3,14 @@
 // Firebase 콘솔 › 프로젝트 설정 › 내 앱 › 웹 앱의 firebaseConfig 값을 아래 firebase: 자리에 붙여 넣으세요.
 // 값이 비어 있으면(null) 학생 화면은 각자 기기에만 저장하며 그대로 작동해요.
 window.WKS_CONFIG = {
-  firebase: null,
+  firebase: {
+    apiKey: "AIzaSyDfJvxxBVYYULZrs0LmE7NhvHtwQNQbayA",
+    authDomain: "worth-keeping-50187.firebaseapp.com",
+    projectId: "worth-keeping-50187",
+    storageBucket: "worth-keeping-50187.firebasestorage.app",
+    messagingSenderId: "457660490324",
+    appId: "1:457660490324:web:ff7d02a53dac9720a003c1"
+  },
   // 예시)
   // firebase: {
   //   apiKey: "AIza...",
